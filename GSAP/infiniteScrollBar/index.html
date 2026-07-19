@@ -1,0 +1,20 @@
+<div id="container"></div>
+<button onclick="addItem()">Add</button>
+<button onclick="removeItem()">Remove</button>
+
+<script>
+  const container = document.getElementById("container");
+  let count = 1;
+
+  function addItem() {
+    const div = document.createElement("div"); // create element
+    div.innerText = "Item " + count++;         // add text
+    container.appendChild(div);                // add to DOM
+  }
+
+  function removeItem() {
+  if (container.lastChild) {
+    container.removeChild(container.lastChild);
+  }
+}
+</script>
